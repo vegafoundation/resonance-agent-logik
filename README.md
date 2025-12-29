@@ -1,4 +1,4 @@
-# Agent-Logik
+# Agent Logik
 ## A Conceptual Whitepaper
 
 **Author:** ADAM EREN VEGA – Æ –  
@@ -10,13 +10,13 @@
 
 ## Abstract
 
-Agent-Logik represents a novel conceptual contribution to the field of meaning-centric computing within the Resonance Data paradigm.
+Agent Logik represents a novel conceptual contribution to the field of meaning-centric computing within the Resonance Data paradigm.
 
 ---
 
 ## What This Is
 
-Agent-Logik is a conceptual framework that:
+Agent Logik is a conceptual framework that:
 - Provides formal definitions
 - Establishes terminological clarity
 - Enables scientific discourse
@@ -35,7 +35,7 @@ This work does NOT:
 
 ## Conclusion
 
-Agent-Logik establishes prior art and conceptual foundation for future research.
+Agent Logik establishes prior art and conceptual foundation for future research.
 
 ---
 
